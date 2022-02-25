@@ -26,6 +26,8 @@ D.1) Work Instance 1: Read in entries from data file followed by listing. The da
 
 D.2) Work Instance 2: immediately following D.1 do an addition of new AddressEntry object followed by a listing
 Show result of a new listing to standard output
+<img width="916" alt="Screen Shot 2022-02-25 at 3 27 52 PM" src="https://user-images.githubusercontent.com/65309888/155816533-acb23323-3d25-4bec-9600-b64ebddccafc.png">
+
 
 D.3) Work Intsance 3: immediately folllowing D.2 do a removal of a entry followed by a listing 
 
