@@ -2,14 +2,19 @@ Welcome to the AddressBookApplication wiki!
 
 
 Section A: Description- give a detailed description of how your system works including:
+
 A.1)State of System: a description of what parts are or are not working ---give details. If your system is NOT working and you do not show screenshots of how it is failing and show you have through screen shots tried to insert breakpoints and done debugging you will have points taken off.
 
 A.2)List of Classes: with brief desciption of purpose, discuss any data structures/algorithms used their efficiency in relation to the main operations of our menu - loading, addition, removal, find, listing, saving. Use O(n) terminonlogy where n is the number of entries.
 
 Section B: JavaDoc URL: Posting of JavaDoc code to your server account. Turn in URL to website. Every class, its variables and methods MUST be documented/described --not just listed.
+
 Section C: UML/Design: contains the following
 
-C.1) UML Class Hierarchy Diagram: showing Hierarchy and Cardinality and Object Associations for this project.
+C.1) UML Class Hierarchy Diagram: showing Hierarchy and Cardinality and Object A
+UML chart from lucid chart link -> https://lucid.app/lucidchart/40905897-e402-4cf1-af73-5d0d58d99425/edit?invitationId=inv_fe7cca30-8fbc-47ef-9403-e4adbd8478fb
+<img width="641" alt="Screen Shot 2022-02-25 at 3 11 05 PM" src="https://user-images.githubusercontent.com/65309888/155815238-525ced0d-ac78-4d8a-aa36-9aade69ffc5e.png">
+ssociations for this project.
 
 Section D: Working Screenshots: screenshots showing your Java Application working (capture screen dumps into a word document) for the following cases:
 
