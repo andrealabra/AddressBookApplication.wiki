@@ -37,6 +37,8 @@ D.3) Work Intsance 3: immediately folllowing D.2 do a removal of a entry followe
 D.4) Work Instance 4: immediately following D.3 do a find using input that should retrieve at least one entry. Now do a find using input that should retrieve no entries.
 Place screenshots of each find here. 
 
+<img width="908" alt="Screen Shot 2022-02-25 at 3 32 49 PM" src="https://user-images.githubusercontent.com/65309888/155816965-df57fec2-4902-4ac7-b4f4-4cfbe5d60574.png">
+
 
 Section E: Commit Hisotry Screen shots showing the GitHub repository commits, Show Code tree
 
