@@ -41,5 +41,7 @@ Place screenshots of each find here.
 
 
 Section E: Commit Hisotry Screen shots showing the GitHub repository commits, Show Code tree
+I had previously created a repository for this assignment when we had exercise due for it and uploaded my first java doc, but I had issues with token access from IntelliJ so I had to create a new repository so it will not show my prior commits 
+ 
 
 Section F: Demonstrate Project
