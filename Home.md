@@ -19,6 +19,10 @@ UML chart from lucid chart link -> https://lucid.app/lucidchart/40905897-e402-4c
 Section D: Working Screenshots: screenshots showing your Java Application working (capture screen dumps into a word document) for the following cases:
 
 D.1) Work Instance 1: Read in entries from data file followed by listing. The data file must contain a minimum of 5 addresses. Show output screenshot and also show corresponding contents of data file
+<img width="1440" alt="Screen Shot 2022-02-25 at 3 23 57 PM" src="https://user-images.githubusercontent.com/65309888/155816299-907307f7-4565-4b78-a68b-e888733e3821.png">
+
+<img width="1440" alt="Screen Shot 2022-02-25 at 3 24 02 PM" src="https://user-images.githubusercontent.com/65309888/155816308-32fc9690-3a7f-453c-b54b-a5626c00d820.png">
+
 
 D.2) Work Instance 2: immediately following D.1 do an addition of new AddressEntry object followed by a listing
 Show result of a new listing to standard output
