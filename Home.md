@@ -25,11 +25,14 @@ D.1) Work Instance 1: Read in entries from data file followed by listing. The da
 
 
 D.2) Work Instance 2: immediately following D.1 do an addition of new AddressEntry object followed by a listing
-Show result of a new listing to standard output
+Show result of a new listing to standard output (i do have a bug here) 
 <img width="916" alt="Screen Shot 2022-02-25 at 3 27 52 PM" src="https://user-images.githubusercontent.com/65309888/155816533-acb23323-3d25-4bec-9600-b64ebddccafc.png">
 
 
 D.3) Work Intsance 3: immediately folllowing D.2 do a removal of a entry followed by a listing 
+
+<img width="926" alt="Screen Shot 2022-02-25 at 3 30 13 PM" src="https://user-images.githubusercontent.com/65309888/155816751-b3bdb06b-a514-4d40-9a97-fadd6e3c0ac3.png">
+
 
 D.4) Work Instance 4: immediately following D.3 do a find using input that should retrieve at least one entry. Now do a find using input that should retrieve no entries.
 Place screenshots of each find here. 
