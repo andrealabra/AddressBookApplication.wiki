@@ -11,10 +11,9 @@ Section B: JavaDoc URL: Posting of JavaDoc code to your server account. Turn in 
 
 Section C: UML/Design: contains the following
 
-C.1) UML Class Hierarchy Diagram: showing Hierarchy and Cardinality and Object A
+C.1) UML Class Hierarchy Diagram: showing Hierarchy and Cardinality and Object Associations for this project.
 UML chart from lucid chart link -> https://lucid.app/lucidchart/40905897-e402-4cf1-af73-5d0d58d99425/edit?invitationId=inv_fe7cca30-8fbc-47ef-9403-e4adbd8478fb
-<img width="641" alt="Screen Shot 2022-02-25 at 3 11 05 PM" src="https://user-images.githubusercontent.com/65309888/155815238-525ced0d-ac78-4d8a-aa36-9aade69ffc5e.png">
-ssociations for this project.
+<img width="641" alt="Screen Shot 2022-02-25 at 3 11 05 PM" src="https://user-images.githubusercontent.com/65309888/155815238-525ced0d-ac78-4d8a-aa36-9aade69ffc5e.png"> 
 
 Section D: Working Screenshots: screenshots showing your Java Application working (capture screen dumps into a word document) for the following cases:
 
