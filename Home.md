@@ -43,5 +43,12 @@ Place screenshots of each find here.
 Section E: Commit Hisotry Screen shots showing the GitHub repository commits, Show Code tree
 I had previously created a repository for this assignment when we had exercise due for it and uploaded my first java doc, but I had issues with token access from IntelliJ so I had to create a new repository so it will not show my prior commits 
  
+<img width="1440" alt="Screen Shot 2022-02-25 at 3 56 32 PM" src="https://user-images.githubusercontent.com/65309888/155818984-267b2a85-46ba-4142-b075-2b6ea8bb7615.png">
+
+Screenshot of my GitHub with Octotree extension
+<img width="1440" alt="Screen Shot 2022-02-25 at 3 55 12 PM" src="https://user-images.githubusercontent.com/65309888/155819029-2e604f20-77ca-4ae3-95c5-7c6c9efafbf8.png">
+
+
+
 
 Section F: Demonstrate Project
